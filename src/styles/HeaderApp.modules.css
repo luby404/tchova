@@ -1,0 +1,38 @@
+.header_app {
+    border-radius: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.header_app .logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.menu a {
+    font-size: .8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.menu a span {
+    display: none;
+}
+.menu a.ative {
+    background-color: var(--primaria);
+    color: var(--text2);
+}
+.menu a.ative span {
+    display: flex;
+}
+
+@media (max-width:680px) {
+    .menu {display: none;}
+}

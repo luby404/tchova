@@ -1,0 +1,45 @@
+.lista_mv {
+    background-color: var(--secundaria);
+    padding: 1rem 10px;
+    border-radius: 10px;
+}
+
+.lista_mv .price {
+    font-weight: bold;
+    font-size: .86rem;
+}
+
+.lista_mv.entrada .price {
+    color: #0ac70ad5;
+}
+
+.lista_mv.saida .price {
+    color: #da1212d5;
+}
+
+
+.lista_mv .desc {
+    font-size: .8rem;
+    opacity: .7;
+}
+
+.status {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #000000bb;
+}
+
+.status.entrada {
+    background-color: #0ac70ad5;
+    
+}
+
+.status.saida {
+    background-color: #da1212d5;
+    
+}

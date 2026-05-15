@@ -1,0 +1,43 @@
+.navbar {
+    padding: 10px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    background-color: var(--secundaria);
+    border-radius: 10px;
+    
+}
+
+.navbar a {
+    font-size: 1rem;
+    text-decoration: none;
+    color: var(--primaria);
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.navbar a span {
+    font-size: .8rem;
+    display: none;
+}
+
+.navbar a.ative {
+    background-color: var(--primaria);
+    color: var(--text2);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.navbar a.ative  span {
+    display: flex;
+}
+
+@media (min-width: 680px) {
+    .navbar {display: none;}
+}

@@ -1,0 +1,23 @@
+.contents_buttons {
+    display: flex;
+    align-items: center;
+
+    background-color: var(--secundaria);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.button_link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #d2d2d2;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: .8rem;
+    cursor: pointer;
+}
+.button_link.ative {
+    background-color: var(--primaria);
+    color: var(--text2);
+}

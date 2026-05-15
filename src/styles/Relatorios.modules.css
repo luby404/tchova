@@ -1,0 +1,23 @@
+.grid_resumo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.grid_resumo .card {
+    background-color: var(--secundaria);
+    padding: 1rem;
+    border-radius: 10px;
+
+}
+.card strong {
+    font: .8rem;
+}
+.card span{
+    font-size: .8rem;
+    opacity: .7;
+}
+
+@media (min-width:680px) {
+    .grid_resumo{grid-template-columns: repeat(4, 1fr);}
+}

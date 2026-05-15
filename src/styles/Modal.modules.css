@@ -1,0 +1,52 @@
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-color: #00000052;
+    backdrop-filter: blur(5px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.overlay .modal {
+    background-color: var(--secundaria);
+    padding: 10px;
+    width: 100%;
+    max-width: 300px;
+    min-height: 60px;
+    border-radius: 10px;
+    
+
+}
+
+.grid_form .entry {
+   width: 100%;
+}
+
+.grid_form .entry span {
+    font-size: .8rem;
+}
+
+.entry .input {
+    padding: 10px;
+    border: 0;
+    background-color: #d2d2d2b7;
+    border-radius: 10px;
+
+    font-size: .8rem;
+}
+
+.entry textarea {
+    background-color: #d2d2d2b7;
+    border: 0;
+    padding: 10px;
+    resize: none;
+    font-size: .8rem;
+    outline: none;
+}

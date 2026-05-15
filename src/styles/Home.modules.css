@@ -1,0 +1,43 @@
+.content_Home {
+    padding: 10px;
+
+    background-color: var(--secundaria);
+    border-radius: 10px;
+    min-height: 130px;
+    position: relative;
+    
+}
+
+.content_Home .price {
+    font-size: 1.5rem;
+}
+
+.content_Home .descricao {
+    font-size: .8rem;
+    opacity: .7;
+}
+
+.content_Home .float_button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.content_Movimentations {
+    width: 100%;
+    height: calc(100% - 150px);
+    flex: 1;
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+
+}
+
+.text {
+    font-size: .9rem;
+    font-weight: bold;
+    opacity: .7;
+}
